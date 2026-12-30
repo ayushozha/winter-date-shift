@@ -1,0 +1,17 @@
+{
+  "name": "winter-date-shift",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Plan your last working day in three months of the 2026 calendar. Weekends and blackouts change the route.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/date-shift/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/date-shift/rules.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py date-shift"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
